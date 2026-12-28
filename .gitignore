@@ -1,0 +1,21 @@
+# datasets
+data/
+
+# outputs
+output/
+checkpoints/
+ckpt/
+results/
+
+# generated pseudo anomalies
+pseudo_anomaly/
+
+# python
+__pycache__/
+*.py[cod]
+*.log
+nohup.out
+
+# misc
+.DS_Store
+.ipynb_checkpoints/
